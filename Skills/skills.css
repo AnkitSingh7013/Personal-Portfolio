@@ -1,60 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
 body {
-  background-color: black;
-  color: white;
-  font-family: "Poppins", sans-serif;
+    background-color: black;
+    color: white;
+    font-family: "Poppins", sans-serif;
 }
 
 nav {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  height: 80px;
-  background-color: #000000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: #000000;
 }
 
 nav ul {
-  display: flex;
-  justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 nav ul li {
-  list-style: none;
-  margin: 0 23px;
+    list-style: none;
+    margin: 0 23px;
 }
 
 nav ul li a {
-  text-decoration: none;
-  color: white;
+    text-decoration: none;
+    color: white;
 }
 
 nav ul li a:hover {
-  color: rgb(193, 193, 211);
-  font-size: 1.02rem;
+    color: rgb(193, 193, 211);
+    font-size: 1.02rem;
+}
+
+main hr {
+    border: 0;
+    background: #9c97f1;
+    height: 1.2px;
+    margin: 60px 84px;
+}
+
+.social-icons{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    display: inline-block;
+   text-decoration: none;
+   transition: all 0.3s ease;
+}
+.social-icons a:hover{
+    font-size: 35px;
 }
 
 
+.left {
+    font-size: 1.5rem;
+}
+
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 100px 0;
+
+}
+
+.firstSection>div {
+    width: 30%;
+}
+
+.leftSection {
+    font-size: 2rem;
+}
+
+.leftSection .buttons {
+    padding: 50px 0;
+}
+
+.leftSection .btn {
+    padding: 12px;
+    background-color: #06B6D4;
+    color: black;
+    border: 2px solid white;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.rightSection img {
+    width: 80%;
+    margin: 0px 75px 0 0;
+    border: 5px solid white;
+    border-radius: 50%;
+
+}
+
+.purple {
+    color: #06B6D4;
+}
+
+#element {
+    color: #06B6D4;
+}
+
 .secondSection {
-  max-width: 80vw;
-  margin: auto;
+    max-width: 80vw;
+    margin: auto;
 }
 
 .secondSection h1 {
-  font-size: 1.9rem;
+    font-size: 1.9rem;
+}
+
+.description {
+    font-size: 20px;
 }
 
 .skills {
-  display: flex;
-  justify-items: auto;
-  text-align: center;
-  align-items: center;
-  justify-content: space-between;
+    display: flex;
+    justify-items: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
 
 }
 
 .img2 {
-  height: 10 0px;
-  width: 100px;
+    height: 10 0px;
+    width: 100px;
 }
+
+.heading {
+    text-align: center;
+}
+
+footer {
+    background-color: #23232f;
+    width: 95rem;
+    height: auto;
+
+}
+
+.foot {
+    font-size: 32px;
+    font-weight: 500;
+    margin: 100px 60px;
+    padding: 8px 12px;
+}
+
+.container {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    padding: 40px 0px;
+}
+
+.box {
+    width: 33.3%;
+    height: auto;
+    float: left;
+}
+
+.image {
+    height: 200px;
+    width: 210px;
+}
+
+.copyright {
+    text-align: center;
+    padding: 30px 0px;
+    clear: both;
+}
+
+.quick,
+.social {
+    text-align: center;
+    padding: 8px 12px;
+}
+
+.q-link li,
+.s-link li {
+    padding: 8px 12px;
+    text-align: center;
+    list-style-type: none;
+    cursor: pointer;
+}
+
+.q-link li:hover,
+.s-link li:hover {
+    color: black;
+}
+
 
 /* ========================= */
 /* RESPONSIVE MEDIA QUERIES  */
@@ -63,219 +208,290 @@ nav ul li a:hover {
 /* Tablet Devices */
 @media only screen and (max-width: 1024px) {
 
-  nav {
-    flex-direction: column;
-    height: auto;
-    padding: 20px 0;
-  }
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
 
-  nav ul {
-    flex-wrap: wrap;
-    margin-top: 10px;
-  }
+    nav ul {
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
 
-  nav ul li {
-    margin: 10px 15px;
-  }
+    nav ul li {
+        margin: 10px 15px;
+    }
 
-  .firstSection {
-    flex-direction: column-reverse;
-    text-align: center;
-    margin: 60px 20px;
-  }
+    .firstSection {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin: 60px 20px;
+    }
 
-  .firstSection>div {
-    width: 90%;
-  }
+    .firstSection>div {
+        width: 90%;
+    }
 
-  .leftSection {
-    margin-top: 30px;
-    font-size: 1.8rem;
-  }
+    .leftSection {
+        margin-top: 30px;
+        font-size: 1.8rem;
+    }
 
-  .rightSection img {
-    width: 60%;
-    margin: 0;
-  }
+    .rightSection img {
+        width: 60%;
+        margin: 0;
+    }
 
-  .skills {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 30px;
-  }
+    .skills {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
 
-  .description {
-    font-size: 18px;
-    line-height: 1.8;
-  }
+    .description {
+        font-size: 18px;
+        line-height: 1.8;
+    }
 
-  footer {
-    width: 100%;
-  }
+    footer {
+        width: 100%;
+    }
 
-  .box {
-    width: 100%;
-    text-align: center;
-    margin-bottom: 30px;
-  }
+    .box {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
 
-  .foot {
-    margin: 30px 0;
-  }
+    .foot {
+        margin: 30px 0;
+    }
 }
 
+.menu-btn{
+    display: none;
+}
 
 /* Mobile Devices */
 @media only screen and (max-width: 768px) {
+    .nav{
+        display: grid;
+        grid-template-columns: 40px 1fr auto;
+        align-items: center;
+        width: 100%;
+        padding: 12px 15px;
+        box-sizing: border-box;
+        position: relative;
+        gap: 10px;  
+    }
 
-  .left {
-    font-size: 1.2rem;
-    text-align: center;
-  }
+    .menu-btn{
+        background-color: white;
+        border-radius: 12px;
+        width: 45px;
+       border: none;
+       grid-column: 1;
+       display: block;
+       grid-row: 1;
+       justify-self: start;
+       font-size: 1.5rem;
+       cursor: pointer;
+       z-index: 10;
+    }
 
-  nav ul {
-    padding: 0;
-  }
+    .left {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
+        text-align: center;
+        white-space: nowrap;
+        font-size: 18px;
+    }
 
-  nav ul li {
-    margin: 8px;
-  }
+    .social-icons{
+       grid-column: 3;
+       grid-row: 1;
+       display: flex;
+       align-items: center;
+       justify-content: flex-end;
+       gap: 12px;
+       margin : 0px;
+       padding: 0px;
+    }
 
-  nav ul li a {
-    font-size: 14px;
-  }
+    .social-icons a{
+font-size: 20px;
+    }
 
-  .leftSection {
-    font-size: 1.4rem;
-    padding: 0 15px;
-  }
+    .nav-links{
+       display: none;
+       grid-column: 1 / -1;
+       grid-row: 2;
+       width: 100%;
+       flex-direction: column;
+       align-items: center;
+       text-align: center;
+       gap: 10px;
+       padding: 10px 0;
+    }
 
-  .leftSection .buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    align-items: center;
-  }
+    .nav-links.active{
+        display: flex;
+    }
 
-  .leftSection .btn {
-    width: 80%;
-    font-size: 16px;
-  }
+    .nav-links li{
+        list-style: none;
+        margin: 5px 0;
+    }
 
-  .rightSection img {
-    width: 70%;
-  }
+    .nav-links li a{
+        font-size: 16px;
+    }
 
-  .secondSection {
-    max-width: 95vw;
-  }
+    nav ul {
+        padding: 0;
+    }
 
-  .secondSection h1 {
-    font-size: 1.5rem;
-    text-align: center;
-  }
+    nav ul li {
+        margin: 8px;
+    }
 
-  .description {
-    font-size: 16px;
-    text-align: justify;
-  }
+    nav ul li a {
+        font-size: 14px;
+    }
 
-  .skills h2 {
-    margin-top: 15px;
-  }
+    .leftSection {
+        font-size: 1.4rem;
+        padding: 0 15px;
+    }
 
-  .skills img {
-    width: 70px;
-  }
+    .leftSection .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
 
-  .image {
-    width: 160px;
-    height: auto;
-  }
+    .leftSection .btn {
+        width: 80%;
+        font-size: 16px;
+    }
 
-  .foot,
-  .social,
-  .quick {
-    font-size: 24px;
-  }
+    .rightSection img {
+        width: 70%;
+    }
 
-  .copyright {
-    font-size: 14px;
-    padding: 20px 10px;
-  }
+    .secondSection {
+        max-width: 95vw;
+    }
+
+    .secondSection h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .description {
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    .skills h2 {
+        margin-top: 15px;
+    }
+
+    .skills img {
+        width: 70px;
+    }
+
+    .image {
+        width: 160px;
+        height: auto;
+    }
+
+    .foot,
+    .social,
+    .quick {
+        font-size: 24px;
+    }
+
+    .copyright {
+        font-size: 14px;
+        padding: 20px 10px;
+    }
 }
 
 
 /* Small Mobile Devices */
 @media only screen and (max-width: 480px) {
 
-  nav {
-    padding: 15px 0;
-  }
+    nav {
+        padding: 15px 0;
+    }
 
-  .left {
-    font-size: 1rem;
-  }
+    .left {
+        font-size: 1rem;
+    }
 
-  nav ul li {
-    margin: 6px;
-  }
+    nav ul li {
+        margin: 6px;
+    }
 
-  nav ul li a {
-    font-size: 12px;
-  }
+    nav ul li a {
+        font-size: 12px;
+    }
 
-  .leftSection {
-    font-size: 1.2rem;
-  }
+    .leftSection {
+        font-size: 1.2rem;
+    }
 
-  #element {
-    font-size: 1.3rem;
-  }
+    #element {
+        font-size: 1.3rem;
+    }
 
-  .leftSection .btn {
-    width: 90%;
-    padding: 10px;
-    font-size: 14px;
-  }
+    .leftSection .btn {
+        width: 90%;
+        padding: 10px;
+        font-size: 14px;
+    }
 
-  .rightSection img {
-    width: 80%;
-    border-width: 3px;
-  }
+    .rightSection img {
+        width: 60%;
+        border-width: 3px;
+    }
 
-  .description {
-    font-size: 15px;
-    line-height: 1.7;
-  }
+    .description {
+        font-size: 15px;
+        line-height: 1.7;
+    }
 
-  .skills {
-    gap: 20px;
-  }
+    .skills {
+        gap: 20px;
+    }
 
-  .skills img {
-    width: 60px;
-  }
+    .skills img {
+        width: 60px;
+    }
 
-  .image {
-    width: 130px;
-  }
+    .image {
+        width: 130px;
+    }
 
-  .foot {
-    font-size: 22px;
-  }
+    .foot {
+        font-size: 22px;
+    }
 
-  .social,
-  .quick {
-    font-size: 20px;
-  }
+    .social,
+    .quick {
+        font-size: 20px;
+    }
 
-  .q-link li,
-  .s-link li {
-    font-size: 14px;
-  }
+    .q-link li,
+    .s-link li {
+        font-size: 14px;
+    }
 
-  .copyright {
-    font-size: 12px;
-  }
+    .copyright {
+        font-size: 12px;
+    }
 }

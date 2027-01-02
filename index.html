@@ -19,30 +19,32 @@
 
   <body>
     <header>
-      <nav>
+      <nav class="nav">
+        <button class="menu-btn" onclick="toggleMenu()" id="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
         <div class="left">Ankit's Portfolio</div>
-        <div class="right">
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="../About/about.html">About</a></li>
-            <li><a href="../Skills/skills.html">Skills</a></li>
-            <li><a href="#">Projects</a></li>
-            <li>
-              <a href="../Certification/certification.html">Certifications</a>
-            </li>
-            <li><a href="../Contact/contact.html">Contact Me</a></li>
-            <li class="social-icons">
-              <a href="http://www.linkedin.com/in/ankit-singh70"
-                ><i class="fa-brands fa-linkedin"></i
-              ></a>
-              <a href="https://github.com/AnkitSingh7013"
-                ><i class="fa-brands fa-github"></i
-              ></a>
-              <a href="https://www.instagram.com/_ankit_.thakur">
-                <i class="fa-brands fa-instagram"></i
-              ></a>
-            </li>
-          </ul>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="About/about.html">About</a></li>
+          <li><a href="Skills/skills.html">Skills</a></li>
+          <li><a href="#">Projects</a></li>
+          <li>
+            <a href="Certification/certification.html">Certifications</a>
+          </li>
+          <li><a href="Contact/contact.html">Contact Me</a></li>
+        </ul>
+        <div class="social-icons">
+          <a href="http://www.linkedin.com/in/ankit-singh70"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <a href="https://github.com/AnkitSingh7013"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a href="https://www.instagram.com/_ankit_.thakur">
+            <i class="fa-brands fa-instagram"></i
+          ></a>
         </div>
       </nav>
       <hr />
@@ -56,7 +58,7 @@
           <div class="buttons">
             <button class="btn">
               <a
-                href="../PDF/Ankit's Resume.pdf"
+                href="PDF/Ankit's Resume.pdf"
                 download="Ankit's Resume.pdf"
                 style="text-decoration: none; color: black"
                 >Download Resume</a
@@ -72,7 +74,7 @@
           </div>
         </div>
         <div class="rightSection">
-          <img src="../Images/ankit.jpg" alt="Ankit Singh" />
+          <img src="Images/ankit.jpg" alt="Ankit Singh" />
         </div>
       </section>
       <hr />
@@ -80,24 +82,23 @@
         <h1>About Me:</h1>
         <div class="description">
           Hi, I’m Ankit Singh, a passionate and dedicated final-year BCA student
-          with a strong interest in Web Development and modern technologies. I
-          enjoy building responsive and user-friendly web applications using the
-          MERN Stack. I am always eager to learn new technologies and improve my
-          problem-solving, coding, and communication skills. Currently pursuing
-          my Bachelor of Computer Applications (BCA), I have hands-on experience
-          in technologies like HTML, CSS, JavaScript, React.js, Node.js,
-          Express.js, MongoDB, and MySQL. I am also familiar with programming
-          languages such as C, Java, and Python. I have worked on several
-          academic and personal projects that helped me strengthen my
-          development skills and understanding of full-stack applications. My
-          goal is to become a skilled software developer and contribute to
-          innovative and impactful projects. Apart from coding, I enjoy
-          exploring new tech trends and continuously upgrading my technical
-          knowledge to stay updated in the fast-growing IT industry.
+          with a strong interest in Full Stack Development and modern
+          technologies. I enjoy building responsive and user-friendly web
+          applications using the MERN Stack. I am always eager to learn new
+          technologies and improve my problem-solving, coding, and communication
+          skills.I have hands-on experience in web technologies like HTML, CSS,
+          JavaScript, React.js, Node.js, Express.js, MongoDB, and MySQL. I am
+          also familiar with programming languages such as Java, and Python. I
+          have worked on several academic and personal projects that helped me
+          strengthen my development skills and understanding of full-stack
+          applications. My goal is to become a skilled software developer and
+          contribute to innovative and impactful projects. Apart from coding, I
+          enjoy exploring new tech trends and continuously upgrading my
+          technical knowledge to stay updated in the fast-growing IT industry.
           <span style="color: rgb(0, 157, 255); font-weight: bolder"
             >For more information,Click </span
           ><a
-            href="../About/about.html"
+            href="About/about.html"
             style="text-decoration: none; color: crimson; font-weight: bolder"
             >About Me</a
           >
@@ -110,43 +111,35 @@
         <br /><br />
         <div class="skills">
           <h2>Html</h2>
-          <img src="../Images/html.svg" alt="HTML" />
+          <img src="Images/html.svg" alt="HTML" />
           <h2>CSS</h2>
-          <img src="../Images/css.svg" alt="CSS" />
+          <img src="Images/css.svg" alt="CSS" />
           <h2>JavaScript</h2>
-          <img src="../Images/javascript.svg" alt="JavaScript" />
+          <img src="Images/javascript.svg" alt="JavaScript" />
           <h2>React</h2>
-          <img src="../Images/react.svg" alt="React" />
+          <img src="Images/react.svg" alt="React" />
         </div>
         <br /><br /><br />
         <div class="skills">
           <h2>Bootstrap</h2>
-          <img src="../Images/bootstrap-solid 1.png" alt="Bootstrap" />
+          <img src="Images/bootstrap-solid 1.png" alt="Bootstrap" />
           <h2>MySQL</h2>
-          <img src="../Images/Vector.svg" alt="MySQL" />
+          <img src="Images/Vector.svg" alt="MySQL" />
           <h2>Java</h2>
-          <img
-            src="../Images/java-removebg-preview.png"
-            alt="Java"
-            class="img2"
-          />
+          <img src="Images/java-removebg-preview.png" alt="Java" class="img2" />
           <h2>Python</h2>
-          <img
-            src="../Images/py-removebg-preview.png"
-            alt="Python"
-            class="img2"
-          />
+          <img src="Images/py-removebg-preview.png" alt="Python" class="img2" />
         </div>
         <br /><br />
         <br />
         <div class="skills">
           <h2>NodeJs</h2>
-          <img src="../Images/nodejs.png" alt="Node.js" />
+          <img src="Images/nodejs.png" alt="Node.js" />
           <h2>MongoDB</h2>
-          <img src="../Images/mongoDb.png" alt="MongoDB" />
+          <img src="Images/mongoDb.png" alt="MongoDB" />
           <h2>Express Js</h2>
           <img
-            src="../Images/express-js-removebg-preview.png"
+            src="Images/express-js-removebg-preview.png"
             alt="Express.js"
             class="img2"
           />
@@ -160,7 +153,7 @@
           <h3>MSME-TECHNOLOGY DEVELOPMENT CENTRE (PPDCAGRA)</h3>
           <div class="card" style="width: 100%">
             <img
-              src="../Images/msme logo.jpeg"
+              src="Images/msme logo.jpeg"
               alt="MSME certificate"
               class="image"
             />
@@ -170,7 +163,7 @@
               </p>
             </div>
             <a
-              href="../PDF/Msme certificate.pdf"
+              href="PDF/Msme certificate.pdf"
               style="color: crimson; font-weight: bolder; text-decoration: none"
               >See Certificate</a
             >
@@ -182,7 +175,7 @@
           <h3>National Skill Development Corporation</h3>
           <div class="card" style="width: 100%">
             <img
-              src="../Images/nsdc-removebg-preview.png"
+              src="Images/nsdc-removebg-preview.png"
               alt="NSDC certificate"
               class="image"
             />
@@ -205,7 +198,7 @@
           <br /><br />
           <div class="card" style="width: 100%">
             <img
-              src="../Images/NS-removebg-preview.png"
+              src="Images/NS-removebg-preview.png"
               alt="Newton School certificate"
               class="image"
             />

@@ -1,43 +1,66 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: "Poppins", sans-serif;
 }
 
 nav {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  height: 80px;
-  background-color: #000000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: #000000;
 }
 
 nav ul {
-  display: flex;
-  justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 nav ul li {
-  list-style: none;
-  margin: 0 23px;
+    list-style: none;
+    margin: 0 23px;
 }
 
 nav ul li a {
-  text-decoration: none;
-  color: white;
+    text-decoration: none;
+    color: white;
 }
 
 nav ul li a:hover {
-  color: rgb(193, 193, 211);
-  font-size: 1.02rem;
+    color: rgb(193, 193, 211);
+    font-size: 1.02rem;
 }
 
-
-body {
-  background-color: #000;
-  color: white;
+.social-icons{
+    display: flex;
+    gap: 15px;
+    align-items: center;
 }
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    display: inline-block;
+   text-decoration: none;
+   transition: all 0.3s ease;
+}
+.social-icons a:hover{
+    font-size: 35px;
+}
+
+main hr {
+    border: 0;
+    background: #9c97f1;
+    height: 1.2px;
+    margin: 60px 84px;
+}
+
 
 /* CONTACT SECTION */
 
@@ -138,6 +161,13 @@ button:hover {
   color: #00cfff;
 }
 
+footer {
+    background-color: #23232f;
+    width: 95rem;
+    height: auto;
+
+}
+
 /* RESPONSIVE */
 
 /* ========================= */
@@ -208,86 +238,158 @@ button:hover {
   }
 }
 
+.menu-btn{
+    display: none;
+}
 
 /* Mobile Devices */
 @media only screen and (max-width: 768px) {
+    .nav{
+        display: grid;
+        grid-template-columns: 40px 1fr auto;
+        align-items: center;
+        width: 100%;
+        padding: 12px 15px;
+        box-sizing: border-box;
+        position: relative;
+        gap: 10px;  
+    }
 
-  .left {
-    font-size: 1.2rem;
-    text-align: center;
-  }
+    .menu-btn{
+        background-color: white;
+        border-radius: 12px;
+        width: 45px;
+       border: none;
+       grid-column: 1;
+       display: block;
+       grid-row: 1;
+       justify-self: start;
+       font-size: 1.5rem;
+       cursor: pointer;
+       z-index: 10;
+    }
 
-  nav ul {
-    padding: 0;
-  }
+    .left {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
+        text-align: center;
+        white-space: nowrap;
+        font-size: 18px;
+    }
 
-  nav ul li {
-    margin: 8px;
-  }
+    .social-icons{
+       grid-column: 3;
+       grid-row: 1;
+       display: flex;
+       align-items: center;
+       justify-content: flex-end;
+       gap: 12px;
+       margin : 0px;
+       padding: 0px;
+    }
 
-  nav ul li a {
-    font-size: 14px;
-  }
+    .social-icons a{
+font-size: 20px;
+    }
 
-  .leftSection {
-    font-size: 1.4rem;
-    padding: 0 15px;
-  }
+    .nav-links{
+       display: none;
+       grid-column: 1 / -1;
+       grid-row: 2;
+       width: 100%;
+       flex-direction: column;
+       align-items: center;
+       text-align: center;
+       gap: 10px;
+       padding: 10px 0;
+    }
 
-  .leftSection .buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    align-items: center;
-  }
+    .nav-links.active{
+        display: flex;
+    }
 
-  .leftSection .btn {
-    width: 80%;
-    font-size: 16px;
-  }
+    .nav-links li{
+        list-style: none;
+        margin: 5px 0;
+    }
 
-  .rightSection img {
-    width: 70%;
-  }
+    .nav-links li a{
+        font-size: 16px;
+    }
 
-  .secondSection {
-    max-width: 95vw;
-  }
+    nav ul {
+        padding: 0;
+    }
 
-  .secondSection h1 {
-    font-size: 1.5rem;
-    text-align: center;
-  }
+    nav ul li {
+        margin: 8px;
+    }
 
-  .description {
-    font-size: 16px;
-    text-align: justify;
-  }
+    nav ul li a {
+        font-size: 14px;
+    }
 
-  .skills h2 {
-    margin-top: 15px;
-  }
+    .leftSection {
+        font-size: 1.4rem;
+        padding: 0 15px;
+    }
 
-  .skills img {
-    width: 70px;
-  }
+    .leftSection .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
 
-  .image {
-    width: 160px;
-    height: auto;
-  }
+    .leftSection .btn {
+        width: 80%;
+        font-size: 16px;
+    }
 
-  .foot,
-  .social,
-  .quick {
-    font-size: 24px;
-  }
+    .rightSection img {
+        width: 70%;
+    }
 
-  .copyright {
-    font-size: 14px;
-    padding: 20px 10px;
-  }
+    .secondSection {
+        max-width: 95vw;
+    }
+
+    .secondSection h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .description {
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    .skills h2 {
+        margin-top: 15px;
+    }
+
+    .skills img {
+        width: 70px;
+    }
+
+    .image {
+        width: 160px;
+        height: auto;
+    }
+
+    .foot,
+    .social,
+    .quick {
+        font-size: 24px;
+    }
+
+    .copyright {
+        font-size: 14px;
+        padding: 20px 10px;
+    }
 }
+
 
 
 /* Small Mobile Devices */
